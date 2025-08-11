@@ -1,0 +1,110 @@
+/* reset css mặc định */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    /* chiều cao ít nhất bằng viewport */
+}
+
+/* thanh điều hướng */
+.header {
+    background-color: rgb(50, 52, 50);
+    color: white;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    /* căn giữa theo chiều dọc */
+    justify-content: space-between;
+    /* phần tử đầu - cuối cách đều */
+    height: 100px;
+}
+
+h1 {
+    margin: 50px;
+}
+
+.link {
+    text-align: center;
+    /* căn  giũa */
+    font-size: 17px;
+    margin: 50px;
+}
+
+.link ul {
+    list-style: none;
+    display: flex;
+    gap: 50px;
+}
+
+.link a {
+    color: white;
+    text-decoration: none;
+}
+
+/* thân */
+.header {
+    height: 100px;
+    background-color: rgb(50, 52, 50);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 20px;
+}
+
+.container {
+    flex: 1;
+    /* phần thân sẽ giãn để lấp đầy khoảng trống */
+    display: flex;
+    flex-direction: column;
+    margin-left: 100px;
+    margin-right: 500px;
+    margin-top: 20px;
+    font-size: 20px;
+    line-height: 40px;
+}
+
+.container-1 {
+    background-color: rgb(153, 230, 153);
+    height: 25%;
+    padding-top: 10px;
+    padding-bottom: 40px;
+    padding-left: 10px;
+}
+
+.container-1 a {
+    text-decoration: none;
+    color: blue;
+}
+
+.container-2 {
+    background-color: rgb(164, 194, 117);
+    flex: 1;
+    padding: 10px;
+}
+
+/* footer : ok */
+footer {
+    background-color: rgb(50, 52, 50);
+    color: white;
+    height: 40px;
+    font-size: 15px;
+
+    display: flex;
+    /* bật flexbox */
+    align-items: center;
+    /* căn giữa theo chiều dọc */
+    justify-content: center;
+    /* căn giữa theo chiều ngang */
+
+}
+
+footer a {
+    text-decoration: none;
+}
